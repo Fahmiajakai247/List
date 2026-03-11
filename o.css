@@ -1,0 +1,61 @@
+body{
+font-family: Arial;
+background: linear-gradient(120deg,#4facfe,#00f2fe);
+margin:0;
+padding:20px;
+text-align:center;
+}
+
+h1{
+color:white;
+}
+
+.form{
+background:white;
+padding:15px;
+border-radius:10px;
+width:60%;
+margin:auto;
+margin-bottom:20px;
+}
+
+input,select{
+padding:10px;
+margin:5px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+padding:10px 15px;
+border:none;
+background:#4facfe;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#2c8cf4;
+}
+
+.card{
+background:white;
+padding:15px;
+margin:10px auto;
+width:60%;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card a{
+text-decoration:none;
+color:#333;
+font-size:18px;
+font-weight:bold;
+}
+
+.kategori{
+color:gray;
+font-size:14px;
+}

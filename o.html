@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Koleksi Favorit</title>
+<link rel="stylesheet" href="o.css">
+<link rel="manifest" href="o.json">
+<meta name="theme-color" content="#4facfe">
+</head>
+
+<body>
+
+<h1>Koleksi Favorit Saya</h1>
+
+<div class="form">
+<input type="text" id="judul" placeholder="Judul Anime / Manhwa / Novel">
+<select id="kategori">
+<option value="Anime">Anime</option>
+<option value="Manhwa">Manhwa</option>
+<option value="Novel">Novel</option>
+<option value="Donghua">Donghua</option>
+</select>
+
+<input type="text" id="link" placeholder="Link Website Baca / Tonton">
+
+<button onclick="tambahFavorit()">Tambah</button>
+</div>
+
+
+<div class="filter">
+<button onclick="filterKategori('Semua')">Semua</button>
+<button onclick="filterKategori('Anime')">Anime</button>
+<button onclick="filterKategori('Manhwa')">Manhwa</button>
+<button onclick="filterKategori('Novel')">Novel</button>
+<button onclick="filterKategori('Donghua')">Donghua</button>
+</div>
+
+
+<div id="list"></div>
+
+<script src="o.js"></script>
+<script src="service-worker.js"></script>
+</body>
+</html>
